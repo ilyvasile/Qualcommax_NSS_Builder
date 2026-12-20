@@ -1,0 +1,66 @@
+{
+ "latest": "ppe-nss-20261220T135748Z-50634222711",
+ "releases": [
+  {
+   "tag": "ppe-nss-20261220T135748Z-50634222711",
+   "time": 1797792540,
+   "groups": [
+    "redmi_ax6"
+   ]
+  },
+  {
+   "tag": "ppe-nss-20261129T111703Z-46256438728",
+   "time": 1795962360,
+   "groups": [
+    "redmi_ax6"
+   ]
+  },
+  {
+   "tag": "ppe-nss-20261122T162017Z-45043236861",
+   "time": 1795375603,
+   "groups": [
+    "redmi_ax6"
+   ]
+  }
+ ],
+ "flavours": {
+  "ppe-nss": {
+   "latest": "ppe-nss-20261220T135748Z-50634222711",
+   "releases": [
+    {
+     "tag": "ppe-nss-20261220T135748Z-50634222711",
+     "time": 1797792540,
+     "groups": [
+      "redmi_ax6"
+     ]
+    },
+    {
+     "tag": "ppe-nss-20261129T111703Z-46256438728",
+     "time": 1795962360,
+     "groups": [
+      "redmi_ax6"
+     ]
+    },
+    {
+     "tag": "ppe-nss-20261122T162017Z-45043236861",
+     "time": 1795375603,
+     "groups": [
+      "redmi_ax6"
+     ]
+    }
+   ]
+  },
+  "ppe-wifi-offload": {
+   "latest": "ppe-wifi-offload-20261220T135802Z-50634222711",
+   "releases": [
+    {
+     "tag": "ppe-wifi-offload-20261220T135802Z-50634222711",
+     "time": 1797792446,
+     "groups": [
+      "redmi_ax6"
+     ]
+    }
+   ]
+  }
+ }
+}
